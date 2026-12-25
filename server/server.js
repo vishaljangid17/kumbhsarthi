@@ -1,6 +1,6 @@
-
 require("dotenv").config();
 
+const path = require("path");
 const express = require("express");
 const cors = require("cors");
 
@@ -22,12 +22,8 @@ app.use(cors({
 
 app.use(express.json());
 
-app.get("/", (req, res) => {
-  res.json({
-    success: true,
-    message: "Welcome to KumbhSarthi API",
-  });
-});
+// Serves the built React app, including index.html at "/"
+app.use(express.static(path.join(__dirname, "../client/dist")));
 
 app.get("/api/health", (req, res) => {
   res.json({
