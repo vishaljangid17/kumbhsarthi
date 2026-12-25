@@ -94,6 +94,9 @@ Open http://localhost:5173
 ### Food section
 ![Food section](screenshots/food.png)
 
+### Report section
+![Report section](screenshots/report.png)
+
 ## Testing
 
 Manual checks performed during development should be recorded here. The following are areas to verify before submission:
