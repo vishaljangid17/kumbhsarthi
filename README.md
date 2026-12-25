@@ -2,72 +2,139 @@
 
 A MERN visitor companion for the Nashik–Trimbakeshwar Simhastha 2027.
 
-**Live demo:** https://kumbhsarthi-1.onrender.com/
-(Free hosting: the first visit can take a minute.)
+**Live Demo:** https://kumbhsarthi-1.onrender.com/
+
+*Free hosting: the first visit can take a minute while the server starts.*
 
 ## Why I built this
-The Simhastha is coming to Nashik in 2027, and a visitor has a lot to figure out: when the snan dates are, where to go, what to eat and where to stay. I wanted to put these basics on one page, with a simple way to report a problem.
+
+The Simhastha is coming to Nashik in 2027, and a visitor has a lot to figure out: when the Snan dates are, where to go, what to eat and where to stay. I wanted to put these basics on one page, with a simple way to report a problem.
 
 ## What you can do
-- Check the snan dates and read about the Kumbh
-- Browse places to visit and open them in Google Maps
-- See some local food picks (photos come from Wikipedia)
-- View listed stays, each marked verified or not verified
-- Report a problem, which gets saved in the database
-- Call 112 in an emergency
+
+- Check the Snan dates and read about the Kumbh.
+- Browse places to visit and open them in Google Maps.
+- See local food suggestions (photos sourced from Wikipedia).
+- View listed stays, each marked verified or not verified.
+- Report a problem, which gets saved in the database.
+- Call 112 in an emergency.
 
 ## Tech stack
-React, Vite, Node.js, Express, MongoDB (Mongoose), Render, MongoDB Atlas
+
+React, Vite, Node.js, Express.js, MongoDB, Mongoose, MongoDB Atlas and Render.
 
 ## Architecture
-I kept deployment simple: a single Express server serves both the React build and the API.
 
-    React (client/) -> Express routes -> controllers -> Mongoose models -> MongoDB
+A single Express server serves the built React application and the API.
+
+```text
+React (client/)
+      |
+      v
+Express server
+      |
+      v
+Routes
+      |
+      v
+Controllers
+      |
+      v
+Mongoose models
+      |
+      v
+MongoDB
+```
+
+### API endpoints
 
 | Method | Endpoint | Purpose |
-| GET | /api/health | Server check |
-| GET | /api/hotels?area=&type= | List stays |
-| POST | /api/hotels | Add a stay |
-| POST | /api/issues | Report a problem |
+|---|---|---|
+| GET | `/api/health` | Server health check |
+| GET | `/api/hotels?area=&type=` | List stays |
+| POST | `/api/hotels` | Add a stay |
+| POST | `/api/issues` | Report a problem |
 
 ## Run locally
+
 You'll need Node.js (LTS) and MongoDB, either local or Atlas. Use two terminals.
 
-Terminal 1:
+**Terminal 1 – Backend**
 
-    cd server
-    npm install
-    cp .env.example .env
-    npm run dev
+```bash
+cd server
+npm install
+cp .env.example .env
+npm run dev
+```
 
-Terminal 2:
+Add your MongoDB connection string to `.env` using the variable expected by the database configuration.
 
-    cd client
-    npm install
-    npm run dev
+**Terminal 2 – Frontend**
+
+```bash
+cd client
+npm install
+npm run dev
+```
 
 Open http://localhost:5173
 
 ## Screenshots
+
+### Home page
 ![Home page](screenshots/home.png)
+
+### Snan dates
 ![Snan dates](screenshots/dates.png)
+
+### Places to visit
 ![Places to visit](screenshots/places.png)
+
+### Food section
 ![Food section](screenshots/food.png)
 
 ## Testing
-_Write what you actually tested and the results._
+
+Manual checks performed during development should be recorded here. The following are areas to verify before submission:
+
+- Application loads using the deployed URL.
+- Snan dates, places and food sections display correctly.
+- Stay listings load from the backend.
+- Problem report submission is saved in MongoDB.
+- Emergency call option opens the phone dialler where supported.
+
+Automated tests have not been implemented.
+
+*Only describe a check as completed if you actually performed it.*
 
 ## AI development experience: Code0
-_Fill in only tasks you really did with Code0 (3–5)._
 
-| Task | What I asked | What Code0 did | What I verified or fixed | Outcome |
-|---|---|---|---|---|
-|  |  |  |  |  |
+I attempted to use the Code0 VS Code extension as required for this assessment. However, I faced sign-in and extension access issues and could not complete the intended workflow with Code0.
 
-_Other AI tools used:_
+I am disclosing this limitation transparently rather than claiming Code0 activities that I did not perform.
+
+**Other AI tools used:** ChatGPT was used as an additional development assistant for code understanding, debugging guidance and deployment-related assistance.
 
 ## What's still missing
-- Adding a stay (POST /api/hotels) has no login yet, so anyone can do it.
-- There's no rate limit on the API.
-- I haven't added automated tests.
-- Problem reports are only stored. No authority monitors them.
+
+- Adding a stay (`POST /api/hotels`) does not require login yet, so anyone can submit a stay.
+- API rate limiting has not been implemented.
+- Automated tests have not been added.
+- Problem reports are stored in the database, but no authority monitors them.
+- Stay verification labels are informational and do not imply official government verification.
+
+## Disclaimer
+
+KumbhSarthi is an independent student project for informational purposes. It is not an official government application or affiliated with the Kumbh Mela administration.
+
+## Developer
+
+**Vishal Vinodkumar Jangid**
+
+B.E. Computer Engineering  
+Savitribai Phule Pune University
+
+**GitHub:** https://github.com/vishaljangid17/kumbhsarthi
+
+**Live Demo:** https://kumbhsarthi-1.onrender.com/
