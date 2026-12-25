@@ -13,8 +13,8 @@ The Simhastha is coming to Nashik in 2027, and a visitor has a lot to figure out
 ## What you can do
 
 - Check the Snan dates and read about the Kumbh.
-- Browse places to visit and open them in Google Maps.
-- See local food suggestions (photos sourced from Wikipedia).
+- Browse Well Known places to visit and open them in Google Maps.
+- See Famous local food of Nashik, suggestions (photos sourced from Wikipedia).
 - View listed stays, each marked verified or not verified.
 - Report a problem, which gets saved in the database.
 - Call 112 in an emergency.
