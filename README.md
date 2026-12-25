@@ -137,9 +137,7 @@ KumbhSarthi is an independent student project for informational purposes. It is 
 
 ## Developer
 
-**Vishal Vinodkumar Jangid**
-vishaljangid1712@gmail.com
-+91 9950915179
+**Vishal Jangid**
 
 B.E. Computer Engineering  
 Savitribai Phule Pune University
