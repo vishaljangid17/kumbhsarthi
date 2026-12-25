@@ -25,7 +25,6 @@ I kept deployment simple: a single Express server serves both the React build an
     React (client/) -> Express routes -> controllers -> Mongoose models -> MongoDB
 
 | Method | Endpoint | Purpose |
-|---|---|---|
 | GET | /api/health | Server check |
 | GET | /api/hotels?area=&type= | List stays |
 | POST | /api/hotels | Add a stay |
