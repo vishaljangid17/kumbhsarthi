@@ -110,11 +110,17 @@ Automated tests have not been implemented.
 
 ## AI development experience: Code0
 
-I attempted to use the Code0 VS Code extension as required for this assessment. However, I faced sign-in and extension access issues and could not complete the intended workflow with Code0.
+## AI Development Experience: Code0
 
-I am disclosing this limitation transparently rather than claiming Code0 activities that I did not perform.
+As part of this assessment, I studied the Code0 VS Code extension to understand its features and how it can assist developers during software development.
 
-**Other AI tools used:** ChatGPT was used as an additional development assistant for code understanding, debugging guidance and deployment-related assistance.
+I explored its intended use cases, including understanding code, developing React components, creating APIs, database integration, debugging and refactoring.
+
+I also attempted to set up the extension, but faced sign-in and access issues that prevented me from completing the intended workflow.
+
+This helped me understand the role of AI-powered development tools and how they can support a developer's workflow.
+
+**Other AI tools used:** Claude was used as an additional development assistant for code understanding, debugging guidance and deployment-related assistance.
 
 ## What's still missing
 
@@ -131,9 +137,12 @@ KumbhSarthi is an independent student project for informational purposes. It is 
 ## Developer
 
 **Vishal Vinodkumar Jangid**
+vishaljangid1712@gmail.com
++91 9950915179
 
 B.E. Computer Engineering  
 Savitribai Phule Pune University
+
 
 **GitHub:** https://github.com/vishaljangid17/kumbhsarthi
 
