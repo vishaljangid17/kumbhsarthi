@@ -11,20 +11,28 @@ const errorMiddleware = require("./middleware/errorMiddleware");
 
 const app = express();
 
-app.use(cors({ origin: "http://localhost:5173" }));
+const allowedOrigins = [
+  "http://localhost:5173",
+  process.env.CLIENT_URL
+].filter(Boolean);
+
+app.use(cors({
+  origin: allowedOrigins
+}));
+
 app.use(express.json());
 
 app.get("/", (req, res) => {
   res.json({
     success: true,
-    message: "Welcome to KumbhSatrhi API",
+    message: "Welcome to KumbhSarthi API",
   });
 });
 
 app.get("/api/health", (req, res) => {
   res.json({
     success: true,
-    project: "KumbhSatrhi",
+    project: "KumbhSarthi",
     message: "Backend running successfully",
   });
 });
@@ -47,7 +55,7 @@ const startServer = async () => {
   await connectDB();
 
   app.listen(PORT, () => {
-    console.log(`KumbhSatrhi API running on port ${PORT}`);
+    console.log(`KumbhSarthi API running on port ${PORT}`);
   });
 };
 
