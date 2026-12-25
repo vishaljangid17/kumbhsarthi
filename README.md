@@ -111,8 +111,6 @@ Automated tests have not been implemented.
 
 *Only describe a check as completed if you actually performed it.*
 
-## AI development experience: Code0
-
 ## AI Development Experience: Code0
 
 As part of this assessment, I studied the Code0 VS Code extension to understand its features and how it can assist developers during software development.
